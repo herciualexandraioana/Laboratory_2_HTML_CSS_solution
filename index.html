@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Laboratory 2 — HTML & CSS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="page">
+    <div class="header">
+      <div class="brand">
+        <div class="logo">MM</div>
+        <div>
+          <h1>Multimedia — Laboratory 2</h1>
+          <p class="subtitle">HTML structure + CSS styling</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav">
+      <div class="nav-inner">
+        <a href="#intro">Intro</a>
+        <a href="#toc">Contents</a>
+        <a href="#section1">Section 1</a>
+        <a href="#section2">Section 2</a>
+        <a href="#table">Table</a>
+        <a href="#conclusion">Conclusion</a>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="main">
+        <div class="card" id="intro">
+          <h2>Intro</h2>
+          <p>
+            This page demonstrates a basic layout built with <strong>div</strong> containers and styled using CSS.
+            It includes a table of contents with link pseudo-classes, text formatting, and visual effects.
+          </p>
+          <p class="note">
+            Tip: Resize the window to see how the layout adapts.
+          </p>
+        </div>
+
+        <div class="card" id="toc">
+          <h2>Table of contents</h2>
+          <ol class="toc">
+            <li><a href="#section1">Section 1 — Typography</a></li>
+            <li><a href="#section2">Section 2 — Layout blocks</a></li>
+            <li><a href="#table">Sample table</a></li>
+            <li><a href="#conclusion">Conclusion</a></li>
+          </ol>
+        </div>
+
+        <div class="card" id="section1">
+          <h2>Section 1 — Typography</h2>
+          <p>
+            CSS controls <em>font</em>, <em>spacing</em>, and <em>readability</em>. You can also highlight important ideas
+            using <mark>subtle emphasis</mark>.
+          </p>
+
+          <div class="quote">
+            <p>
+              “Good design is as little design as possible.”
+            </p>
+            <p class="quote-author">— Dieter Rams (attributed)</p>
+          </div>
+
+          <ul class="bullets">
+            <li>Readable font sizes</li>
+            <li>Consistent spacing</li>
+            <li>Clear hierarchy with headings</li>
+          </ul>
+        </div>
+
+        <div class="card" id="section2">
+          <h2>Section 2 — Layout blocks</h2>
+          <p>
+            Below is a simple two-column section created with <code>div</code> blocks.
+          </p>
+
+          <div class="grid2">
+            <div class="panel">
+              <h3>Left panel</h3>
+              <p>
+                This panel uses background, border radius, and shadow for a “card” effect.
+              </p>
+              <a class="btn" href="#toc">Back to contents</a>
+            </div>
+
+            <div class="panel">
+              <h3>Right panel</h3>
+              <p>
+                Use CSS for alignment and spacing. Avoid inline styles; keep styles in <code>styles.css</code>.
+              </p>
+              <a class="btn" href="#table">Go to table</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="table">
+          <h2>Sample table</h2>
+          <p>Example table with zebra rows and hover effect:</p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Topic</th>
+                  <th>What you practice</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>HTML structure</td>
+                  <td>Semantic grouping with divs</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>CSS formatting</td>
+                  <td>Typography, spacing, colors</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Links</td>
+                  <td>Pseudo-classes for states</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>Visual effects</td>
+                  <td>Shadows, gradients, hover transitions</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card" id="conclusion">
+          <h2>Conclusion</h2>
+          <p>
+            This is a complete HTML + CSS lab template. You can replace the text content with the one required in your lab
+            (e.g., from Laboratory 1) while keeping the same structure and styles.
+          </p>
+          <a class="btn" href="#intro">Back to top</a>
+        </div>
+      </div>
+
+      <div class="aside">
+        <div class="card">
+          <h3>Checklist</h3>
+          <ul class="check">
+            <li>Layout made with divs</li>
+            <li>External CSS file</li>
+            <li>Table of contents with links</li>
+            <li>Link pseudo-classes</li>
+            <li>Visual effects (hover/shadow)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Link states demo</h3>
+          <p class="small">
+            These show <code>:link</code>, <code>:visited</code>, <code>:hover</code>, <code>:active</code> styles:
+          </p>
+          <p>
+            <a href="#section1">Internal link</a><br />
+            <a href="https://example.com" target="_blank" rel="noreferrer">External link</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>© 2026 — Multimedia Laboratory 2</p>
+    </div>
+  </div>
+</body>
+</html>
